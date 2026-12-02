@@ -1,0 +1,261 @@
+/*
+VOICE: 차분한 학습서 — 종이 바탕, 짙은 초록과 금빛 한 가지 강조
+IDEA: 손때 묻은 문법 노트와 색인 카드
+PICTURE: 개념 페이지의 변동 과정 사슬과 비교표가 화면의 중심
+COLOUR and TYPE: 종이색 바탕, 초록 강조, 명조 제목 + 고딕 본문
+LAYOUT: 상단 고정 탭과 검색, 한 줄 목록 행, 휴대폰 우선
+*/
+:root{color-scheme:light;--bg:#f5f4ee;--paper:#fffefa;--fg:#202e2a;--muted:#52615b;--line:#d7dbce;--green:#215947;--greenbg:#e7f0e9;--gold:#976021;--goldbg:#f3e8d5;--err:#963d34;--errbg:#f7e3df;--shadow:0 3px 15px #263d2d08;--navh:46px}
+html[data-theme=dark]{color-scheme:dark;--bg:#17201e;--paper:#202b27;--fg:#edf2e7;--muted:#bac9be;--line:#41534a;--green:#a1d7b7;--greenbg:#2c4539;--gold:#efc187;--goldbg:#443d30;--err:#efaa9e;--errbg:#4a2f2b;--shadow:none}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--navh) + 12px)}
+body{background:var(--bg);color:var(--fg);margin:0;font:16px/1.62 Yet,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+a{color:var(--green);text-underline-offset:.18em}
+button{cursor:pointer;border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:.45rem .8rem;line-height:1.45;min-height:40px}
+button[disabled]{cursor:default}
+button:hover:not([disabled]){border-color:var(--green)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button.primary,button[aria-pressed=true]{background:var(--green);color:var(--paper);border-color:var(--green)}
+button.quiet{background:transparent;color:var(--muted)}
+button.link{border:0;background:transparent;color:var(--green);text-decoration:underline;padding:.1rem .25rem;min-height:0}
+button.link.strong{font:inherit;font-weight:700;text-decoration:none;padding:0}
+input,select,textarea{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:.55rem .65rem;font-size:16px}
+select{min-height:44px}
+h2{font-size:1.4rem;margin:0;letter-spacing:-.04em}
+h3{font-size:1.08rem;margin:0 0 .4rem}
+p{margin:.3rem 0 .8rem}
+.muted,small,.meta{color:var(--muted)}
+.meta,small{font-size:.85rem}
+.small{font-size:.82rem}
+header{background:var(--paper);border-top:5px solid var(--green)}
+.mast,main,footer,nav{width:min(1100px,100%);margin:auto}
+.mast{padding:22px 28px 16px;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.eyebrow{font-size:.76rem;font-weight:650;letter-spacing:.04em;color:var(--green);margin:0}
+.mast h1{font:650 clamp(1.6rem,3.6vw,2.6rem)/1.25 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;letter-spacing:-.06em;margin:.1rem 0 0}
+#lead{margin:.4rem 0 0;color:var(--muted);font-size:.9rem}
+#lead .link{font-size:.9rem}
+#theme{font-size:.8rem;flex:none}
+.navwrap{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+nav{display:flex;gap:2px;overflow-x:auto;padding:0 24px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{white-space:nowrap;border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;padding:.7rem .75rem;color:var(--muted);font-weight:650;flex:none;min-height:44px}
+nav button[aria-current=page]{color:var(--green);border-color:var(--green);background:transparent}
+main{padding:20px 28px 40px;min-height:65vh}
+footer{padding:16px 28px 32px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+#notice{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--green);color:var(--paper);border-radius:20px;padding:.45rem 1rem;font-size:.9rem;margin:0;z-index:50;max-width:92vw}
+#notice:empty{display:none}
+.headrow,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.headrow{justify-content:space-between;margin:0 0 12px}
+.intro{max-width:70ch;color:var(--muted);margin:0 0 12px}
+.panel,.quiz,.toolbar{background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.panel{padding:16px 18px;margin:0 0 14px}
+.empty{padding:26px 14px;text-align:center;color:var(--muted)}
+.badge{display:inline-block;padding:.12rem .5rem;border-radius:5px;font-size:.75rem;color:var(--green);background:var(--greenbg)}
+.badge.hold{color:var(--gold);background:var(--goldbg)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:thin}
+.chips.wrap{flex-wrap:wrap;overflow:visible}
+.chips.wrap button{flex:0 1 auto;max-width:100%;white-space:normal;text-align:left}
+.chips button{flex:none;border-radius:20px;padding:.35rem .85rem;min-height:40px}
+.chips button small{color:inherit;opacity:.8}
+.chips.small button{min-height:34px;font-size:.85rem;padding:.2rem .7rem}
+/* toolbar */
+.toolbar{position:sticky;top:var(--navh);z-index:20;padding:10px 12px;margin:0 0 14px}
+.toolbar.plain{position:static}
+.searchrow{display:flex;gap:6px;margin-bottom:6px}
+.searchrow input{flex:1}
+.toolbar details{margin-top:2px}
+summary{cursor:pointer;font-size:.88rem;color:var(--green);width:fit-content;padding:.25rem 0}
+.filtergrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 12px;margin-top:6px}
+.filtergrid label,.field{display:flex;flex-direction:column;font-size:.82rem;color:var(--muted);gap:3px}
+.filtergrid select,.field select{width:100%;color:var(--fg)}
+.field{margin-bottom:12px}
+/* rows */
+.rows{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.rows>li{border-bottom:1px solid var(--line)}
+.row{display:flex;flex-direction:column;gap:4px;width:100%;text-align:left;border:0;border-radius:0;background:transparent;padding:.7rem .3rem;min-height:44px}
+.row:hover:not([disabled]){background:var(--greenbg)}
+.row.held .hw{color:var(--muted)}
+.rh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.hw{font:650 1.12rem/1.35 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;letter-spacing:-.03em}
+.lab{font-size:.82rem;color:var(--muted)}
+.rb{font-size:.92rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rm{font-size:.78rem}
+.memo-t{display:block;font-size:.88rem;background:var(--goldbg);border-radius:6px;padding:.3rem .5rem;margin-top:2px}
+.st{display:inline-block;font-size:.7rem;font-weight:700;border-radius:4px;padding:.05rem .35rem;line-height:1.5}
+.st-k{background:var(--greenbg);color:var(--green)}
+.st-c{background:var(--goldbg);color:var(--gold)}
+.st-d{background:var(--green);color:var(--paper)}
+.st-m{border:1px solid var(--line);color:var(--muted)}
+.st-f{background:var(--errbg);color:var(--err)}
+.group{margin:0 0 18px}
+.ghead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.ghead h3{margin:0;font-size:1.02rem}
+.more{width:100%;margin-top:8px;background:transparent;color:var(--green);border-style:dashed}
+.heldbox{margin-top:18px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--paper)}
+.xref{margin-top:14px}
+/* chain */
+.chain{display:flex;flex-wrap:wrap;align-items:flex-end;gap:5px 4px}
+.chain .cw{font:650 1.22rem/1.3 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;margin-right:2px}
+.chain .arr{color:var(--muted);padding-bottom:5px}
+.chain .stp{display:inline-flex;flex-direction:column;border-radius:7px;padding:2px 8px 3px;background:var(--greenbg);line-height:1.35}
+.chain .stp small{font-size:.72rem;color:var(--muted);white-space:nowrap}
+.chain .stp b{font-weight:650}
+.chain .t-del,.chain .t-con{background:var(--goldbg)}
+.chain .t-add{background:transparent;border:1px dashed var(--green)}
+.chain .t-none,.chain .none{background:transparent;border:1px solid var(--line)}
+.chain.compact .stp{padding:1px 6px 2px}
+.chain.compact .stp b{font-size:.92rem}
+.csum{display:block;font-size:.82rem;color:var(--muted);margin-top:4px}
+/* detail dialog */
+dialog{background:var(--paper);color:var(--fg);border:1px solid var(--line);padding:0;border-radius:14px;width:min(680px,96vw);max-height:90vh}
+dialog::backdrop{background:#15251dcc}
+.detail{padding:16px 18px 22px}
+.dtop{display:flex;align-items:center;gap:8px;position:sticky;top:-16px;background:var(--paper);padding:6px 0;z-index:2}
+.dtop button{margin-left:auto}
+.dhw{font:650 1.8rem/1.3 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;letter-spacing:-.04em;margin:.2rem 0 0}
+.detail .lab{display:block;margin-bottom:6px}
+.dchain{margin:10px 0}
+.point{margin:.5rem 0 .8rem}
+.morph{background:var(--greenbg);border-radius:8px;padding:.5rem .7rem;margin:.5rem 0;font-size:.92rem;line-height:1.85}
+.prefix,.suffix,.root,.ending{border-bottom:2px solid var(--gold);padding:.1rem .15rem}
+.root{border-color:var(--green)}
+.suffix{border-bottom-style:double;border-bottom-width:3px}
+.ending{border-bottom-style:dotted}
+.dl a{margin-right:.7rem;font-size:.9rem}
+.dsec{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+.history{list-style:none;padding:0;margin:.4rem 0 .6rem}
+.history li{border-left:3px solid var(--line);padding:.2rem .7rem;margin:.6rem 0;font-size:.9rem}
+.history li p{margin:.12rem 0}
+.history .oh{margin-bottom:.2rem}
+.okc{display:inline-block;font-size:.72rem;font-weight:700;color:var(--paper);background:var(--green);border-radius:4px;padding:0 .35rem}
+.links a,.links .link{margin-right:.8rem}
+.memo{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--muted);margin:.7rem 0}
+.memo textarea{width:100%;resize:vertical}
+.actions input[type=text]{flex:1;min-width:12em}
+.figure{display:block;background:white;max-width:110px;border:1px solid var(--line);margin:.5rem 0}
+/* quiz */
+.quiz{border-top:4px solid var(--green);padding:clamp(16px,4vw,30px);margin-bottom:14px}
+.quiz h3{font:650 clamp(1.6rem,4.5vw,2.3rem)/1.4 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;letter-spacing:-.04em;margin:.4rem 0 .5rem}
+.quiz h3 .pron{font:400 1rem/1 inherit;font-family:inherit}
+.mc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.opt{text-align:left;min-height:52px;padding:.6rem .8rem}
+.opt.right,.pickr.right{background:var(--green);color:var(--paper);border-color:var(--green)}
+.opt.wrong,.pickr.wrong{background:var(--errbg);color:var(--err);border-color:var(--err)}
+.pickr.miss{border:2px dashed var(--green);color:var(--green)}
+.opt[disabled]:not(.right):not(.wrong),.pickr[disabled]:not(.right):not(.wrong):not(.miss){opacity:.55}
+.answer{padding:12px 14px;margin:.8rem 0;background:var(--greenbg);border-radius:10px}
+.answer p:last-child{margin-bottom:0}
+.res{margin:.4rem 0;padding:.45rem .7rem;border-radius:8px;background:var(--greenbg)}
+.res.no{background:var(--goldbg)}
+.answer .res{background:transparent;padding:0}
+.rate{margin-top:12px}
+.rate button{min-height:44px}
+.stats .statgrid{margin-bottom:6px}
+.statgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.statgrid div{border-left:3px solid var(--green);padding:.3rem .7rem}
+.statgrid strong{display:block;font-size:1.4rem;line-height:1.35}
+/* concept */
+.cx-unit{margin:16px 0 26px;scroll-margin-top:calc(var(--navh) + 10px)}
+.cx-unithead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--green);padding-bottom:6px;margin-bottom:10px}
+.cx-unithead h3{font:650 1.32rem/1.3 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;letter-spacing:-.04em;margin:0}
+.cx-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cx-row{display:flex;flex-direction:column;gap:4px;width:100%;height:100%;text-align:left;padding:14px 16px;border-radius:10px}
+.cx-row.done{border-color:var(--green)}
+.cx-rowtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cx-rowtop strong{font-size:1.05rem}
+.cx-rowshort{color:var(--fg);font-size:.92rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cx-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.cx-top button{padding-left:0;border:0}
+.cx-art{max-width:780px}
+.cx-title{font:650 clamp(1.9rem,4.5vw,2.6rem)/1.25 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;letter-spacing:-.05em;margin:4px 0 10px}
+.cx-lead{font-size:1.06rem;line-height:1.7;border-left:4px solid var(--green);padding:.2rem 0 .2rem .9rem;margin:0 0 8px}
+.cx-sec{margin-top:26px}
+.cx-sec>h3,.cx-casehd h3{font-size:1.02rem;color:var(--green);margin:0 0 .55rem}
+.cx-sec>p{max-width:70ch}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+td,th{border-bottom:1px solid var(--line);text-align:left;padding:.45rem .5rem;vertical-align:top}
+th{color:var(--green)}
+.cx-table th[scope=row]{white-space:nowrap;color:var(--fg)}
+.cx-table td{min-width:5.5em}
+.cx-steps{padding-left:1.4rem;margin:0}
+.cx-steps li{margin:.35rem 0}
+.cx-ex,.cx-traps,.cx-quiz,.cx-phr,.bul,.plain{list-style:none;padding:0;margin:0}
+.cx-ex li{padding:.6rem 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.cx-ex li:first-child{border-top:0}
+.cx-phr li{padding:.25rem 0}
+.bul li{position:relative;padding-left:1rem;margin:.3rem 0}
+.bul li::before{content:'';position:absolute;left:.2rem;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--green)}
+.plain li{margin:.5rem 0}
+.cx-traps li{border-left:3px solid var(--gold);padding:.15rem 0 .15rem .85rem;margin:.75rem 0}
+.cx-traps p{margin:.15rem 0}
+.cx-traps small{display:block;font-weight:700;font-size:.76rem}
+.cx-traps .no{color:var(--muted)}
+.cx-traps .no small{color:var(--err)}
+.cx-traps .yes small{color:var(--green)}
+.cx-q{border-top:1px solid var(--line);padding:.7rem 0}
+.cx-q:first-child{border-top:0}
+.cx-q>p{margin:0 0 .3rem}
+.ox{min-width:56px;min-height:44px;font-weight:700}
+.drill{margin-top:26px}
+.drillw{font:650 1.6rem/1.4 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;margin:.4rem 0}
+.drillw .muted{font:400 1rem/1 inherit;font-family:inherit}
+.cx-casehd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.cx-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:30px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+.comparison{margin-top:6px}
+.comparison>h2{font:650 1.5rem/1.3 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif;margin-bottom:4px}
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.twocol .panel h3{color:var(--green)}
+.sub{margin-top:16px}
+.refd .panel{margin:8px 0}
+.refd .rh{margin-bottom:6px}
+.refd .rh button{margin-left:auto}
+.filebtn{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;padding:.45rem .8rem;min-height:40px;cursor:pointer;background:var(--paper)}
+.filebtn input{width:0;height:0;opacity:0;position:absolute}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:var(--paper);padding:5px;z-index:60}
+[hidden]{display:none!important}
+/* 암기: 기출 예문 판단 · 개념 문장 */
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.seg button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;padding:.55rem .85rem;border-radius:10px;min-height:58px}
+.seg button small{font-size:.78rem;color:inherit;opacity:.85;line-height:1.4}
+.qcount{display:block;color:var(--muted)}
+.qmeta{margin:.55rem 0 0;font-size:.9rem;color:var(--muted)}
+.qmeta strong{color:var(--fg)}
+.qtopic{margin:.1rem 0 0;font-size:.82rem;color:var(--muted)}
+.qex{margin:.8rem 0 .2rem;border-left:4px solid var(--gold);background:var(--bg);border-radius:0 8px 8px 0;padding:.5rem .85rem .6rem}
+.qex small{display:block;font-size:.74rem;font-weight:650;color:var(--gold)}
+.qex p{margin:.15rem 0 0;font:500 1.14rem/1.8 Yet,"Noto Serif CJK KR","AppleMyungjo",Batang,serif}
+.qex mark{background:var(--goldbg);color:inherit;border-bottom:2px solid var(--gold);border-radius:2px;padding:0 .08em}
+.quiz h3.qq{font-family:inherit;font-size:1.14rem;font-weight:650;line-height:1.6;letter-spacing:0;margin:.85rem 0 .35rem}
+.quiz p.qq{font-weight:650;margin:.6rem 0 .3rem}
+.qsub{margin:0 0 .4rem;color:var(--muted);font-size:.92rem}
+.oxrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.oxb{text-align:center;font:700 1.7rem/1 inherit;font-family:inherit;min-height:64px}
+.alab{font-weight:650;color:var(--green);margin:.4rem 0 .2rem}
+.oxnote{list-style:none;padding:0;margin:0}
+.oxnote li{border-left:3px solid var(--gold);padding:.2rem 0 .2rem .85rem;margin:.7rem 0}
+.oxnote p{margin:0 0 .2rem}
+.oxnote small{color:var(--err);font-weight:650}
+@media(max-width:740px){
+  .mast{padding:14px 14px 10px}
+  .eyebrow{display:none}
+  #lead{font-size:.82rem}
+  main{padding:14px 12px 30px}
+  nav{padding:0 6px}
+  nav button{padding:.65rem .5rem;font-size:.9rem}
+  .filtergrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .twocol,.cx-list{grid-template-columns:1fr}
+  .mc{grid-template-columns:1fr}
+  .statgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .toolbar{padding:8px 10px;border-radius:0 0 12px 12px;margin-left:-12px;margin-right:-12px;border-left:0;border-right:0}
+  .cx-foot .actions{width:100%}
+  .cx-foot .actions button{flex:1}
+  footer{padding:14px}
+  .detail{padding:12px 14px 20px}
+  .dtop{top:-12px}
+}
+@media print{.navwrap,.toolbar,button,footer,#notice,.chips{display:none!important}body{background:#fff;color:#111}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
