@@ -1,0 +1,289 @@
+# 단어장(Day 26~50) 밖 오답 선택지의 뜻 — 해설용
+make up for|~을 보충하다, 보상하다
+take over|인계받다, 인수하다
+span|기간; 폭, 범위
+curse|저주; 저주하다
+present|현재의; 출석한; 선물
+tide|조수, 조류
+back|뒤의, 뒤쪽의
+nurture|양육하다, 기르다
+raise|기르다; 올리다
+lens|수정체; 렌즈
+student|학생
+blueprint|청사진, 설계도
+booth|부스, 노점
+halt|멈추다, 중단하다
+grant|주다, 수여하다
+concern|관심사, 걱정, 문제
+port|항구
+dock|부두
+swing|흔들리다, 흔들다
+convince|확신시키다, 납득시키다
+persuade|설득하다
+erode|침식시키다
+endure|견디다
+corrode|부식시키다
+dump|(쓰레기를) 버리다
+emit|방출하다, 내뿜다
+grasp|이해, 파악; 꽉 쥐다
+signal|신호
+order|명령; 순서
+disregard|무시하다
+conceptual|개념적인
+extend|연장하다, 확장하다
+longer|더 이상(any longer)
+pursue|추구하다, 계속하다
+premises|(건물이 딸린) 부지, 구내
+quality|특성, 자질; 품질
+pollute|오염시키다
+shell|껍데기, 조개
+magnitude|규모, 크기
+cloth|천
+structure|구조
+scent|냄새, 향기; 자취
+path|길, 오솔길
+malfunction|고장, 오작동
+collapse|붕괴; 무너지다
+complete|완전한
+overtake|따라잡다, 추월하다
+overwhelm|압도하다
+overlook|간과하다; 내려다보다
+accused|고발된, 기소된(accuse 고발하다)
+convicted|유죄 판결을 받은(convict)
+accustomed|익숙한
+acquired|후천적인; 습득된(acquire 얻다)
+stance|입장, 자세
+prominent|두드러진, 저명한
+proficient|능숙한
+productive|생산적인
+graduation|졸업
+gradation|단계적 변화
+explicit|명백한, 명시적인
+recline|기대다, 눕다
+retain|보유하다, 유지하다
+exclaim|외치다
+proclaim|선언하다, 공포하다
+mistake|실수하다; 잘못 알다
+misplace|둔 곳을 잊다
+mislead|오도하다, 속이다
+symbolize|상징하다
+sympathize|동정하다, 공감하다
+prospect|전망, 가능성
+respect|존경
+solitary|고독한, 혼자의
+medicate|약을 투여하다
+meditate|명상하다
+vivid|생생한
+vital|필수적인; 생명의
+temporary|일시적인
+tempting|유혹적인
+temperamental|변덕스러운
+quarrel|다투다
+quench|(갈증을) 풀다; (불을) 끄다
+qualify|자격을 얻다; 제한하다
+imprison|투옥하다
+impose|부과하다, 강요하다
+improve|개선하다
+impoverish|가난하게 하다
+altitude|고도
+attitude|태도
+amplitude|진폭; 넓이
+advert|광고
+advocate|옹호자; 지지하다
+adventure|모험
+consecutive|연속적인
+consistent|한결같은, 일관된
+considerable|상당한
+waver|흔들리다, 망설이다
+legible|읽을 수 있는
+ineligible|자격이 없는
+eligible|자격이 있는
+understood|이해했다(understand)
+feared|두려워했다
+approached|다가갔다
+appreciated|감사했다; 감상했다
+arrested|체포했다
+ordered|명령했다
+commended|칭찬했다(commend)
+commenced|시작했다(commence)
+commandeered|징발했다(commandeer)
+recommended|추천했다
+slow down|늦추다
+accelerate|가속하다
+reverse|뒤집다
+reveal|드러내다
+frank|솔직한
+evasive|얼버무리는
+prompt|즉각적인
+fearful|두려워하는
+careless|부주의한
+shrivel|쪼그라들다, 시들다
+flourish|번성하다
+fade|희미해지다, 약해지다
+wax|커지다, 차오르다
+swell|부풀다
+revive|되살리다
+convict|유죄를 선고하다
+acquire|얻다, 습득하다
+release|풀어주다
+exonerate|무죄임을 밝히다
+absolve|면제하다, 사면하다
+interfere|간섭하다
+settle|해결하다; 정착하다
+mumble|중얼거리다
+dwell|살다; (on) 곱씹다
+combined|결합했다
+consoled|위로했다
+consulted|상의했다
+considered|고려했다
+contested|이의를 제기했다
+discouraged|낙담시켰다
+moistened|축였다
+lifted|들어 올렸다; 북돋웠다
+damaged|손상시켰다
+dismissed|묵살했다; 해고했다
+elevated|높은, 고상한
+arrogant|거만한
+vague|모호한
+made|만들었다
+removed|제거했다
+rented|빌렸다
+revealed|드러냈다
+returned|돌려주었다
+undermine|약화시키다
+underscore|강조하다
+undertake|떠맡다, 착수하다
+understand|이해하다
+uphold|지지하다, 유지하다
+vulnerable|취약한
+suspicious|의심스러운
+resistant|저항력 있는
+sustainable|지속 가능한
+afflicted with|(병에) 시달리는
+impressed by|~에 감명받은
+strict with|~에게 엄격한
+rid of|~을 없앤
+fed up with|~에 질린
+selected|선발했다
+excluded|제외했다
+scolded|꾸짖었다
+isolated|고립시켰다
+abandoned|버렸다
+prevent|막다
+predict|예측하다
+prolong|연장하다
+gather|모이다
+scatter|흩어지다
+disappear|사라지다
+depart|떠나다
+made up|꾸며낸
+manufactured|제조된
+verified|검증된
+borrowed|빌린
+fabulous|멋진, 엄청난
+native|토착의
+indifferent|무관심한
+invasive|침입하는, 외래의
+minor|사소한
+silent|조용한
+saline|소금기 있는
+flexible|유연한
+stubborn|완고한
+obsessive|강박적인
+estimated|추정했다
+wrecked|망가뜨렸다
+recalled|기억해 냈다
+reckless|무모한
+regretted|후회했다
+restore to normal life|정상 생활로 회복시키다
+punish|처벌하다
+rehearse|예행연습하다
+release early|조기 석방하다
+inactive|활동하지 않는
+erupting|분출하는
+doomed|운이 다한
+destructive|파괴적인
+are equal to|~와 같다
+give rise to|~을 일으키다
+depend on|~에 달려 있다
+contribute to|~에 기여하다
+made sure to|반드시 ~했다
+pretended to|~인 척했다
+refused to|~을 거부했다
+hesitated to|~을 망설였다
+was forced to|~하도록 강요받았다
+fiercely|맹렬하게
+politely|공손하게
+secretly|몰래
+briefly|잠시
+reluctantly|마지못해
+returned to|~로 돌아왔다
+supported|지지했다
+depended on|~에 의지했다
+imitated|흉내 냈다
+largely|대체로, 주로
+barely|간신히, 거의 ~ 않는
+partly|부분적으로
+suddenly|갑자기
+hardly|거의 ~ 않는
+attracted|끌어들였다
+disappointed|실망시켰다
+avoided|피했다
+confused|혼란스럽게 했다
+claim ownership of|~의 소유권을 주장하다
+give up|포기하다
+visit|방문하다
+ignore|무시하다
+develop|개발하다
+delayed|지연시켰다
+accelerated|가속했다
+completed|완료했다
+financed|자금을 댔다
+praised|칭찬했다
+criticize himself harshly|자신을 심하게 비난하다
+injure himself|다치다
+praise himself|자화자찬하다
+forgive himself|자신을 용서하다
+defend himself|자신을 변호하다
+achieved something new|새로운 것을 이루었다
+ended in failure|실패로 끝났다
+caused damage|피해를 입혔다
+stayed the same|그대로였다
+went backward|퇴보했다
+are likely to|~하기 쉽다
+are unable to|~할 수 없다
+avoid|피하다
+considering that|~을 고려하면
+although|비록 ~이지만
+unless|~하지 않으면
+provided that|~라면(조건)
+so that|~하도록
+was replaced by|~로 대체되었다
+was caused by|~로 인해 생겼다
+prevented|막았다
+followed|뒤따랐다
+resembled|닮았다
+gathered|모았다
+broke|깨뜨렸다
+buried|묻었다
+threw away|버렸다
+counted|셌다
+get used to|~에 익숙해지다
+leave|떠나다
+transfer to|~로 옮기다
+complain about|~에 대해 불평하다
+build|짓다
+became uncontrollable|통제할 수 없게 되었다
+was forgotten|잊혔다
+was corrected|바로잡혔다
+stopped|멈췄다
+was proven true|사실로 밝혀졌다
+present|현재의
+cram|쑤셔 넣다; 벼락치기 공부하다
+substance|물질
+liquid|액체
+concrete|구체적인, 확실한; 콘크리트
+citation|인용(문), 참고 문헌
+recommendation|추천(서)
+slight|근소한, 약간의
+wide|넓은
