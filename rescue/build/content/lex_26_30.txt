@@ -1,0 +1,201 @@
+# word|pos|English definition|synonyms (;)|antonyms (;)
+aviation|n|the design, building and flying of aircraft|flight; aeronautics|
+primate|n|a mammal of the group that includes humans, apes and monkeys|ape; simian|
+stifle|v|to hold back or suppress something; to make breathing difficult|suppress; smother; repress|encourage; release
+afterlife|n|a life that some people believe begins after death|hereafter; the next world|
+recall|v|to bring something back into the mind|remember; recollect; evoke|forget
+irritant|n|a substance or thing that causes irritation or annoyance|annoyance; nuisance|
+surge|v|to rise or increase suddenly and strongly|soar; swell; rush|plunge
+swollen|a|larger than normal because of swelling or filling|bloated; puffy; enlarged|shrunken
+flutter|v|to flap or wave quickly and lightly|flap; flicker; quiver|
+keen|a|very eager; sharp or quick in perception|eager; avid; sharp|reluctant; dull
+acceptance|n|the act of agreeing to take or approve something|approval; consent; admission|rejection
+specify|v|to state something clearly and in detail|stipulate; designate; spell out|
+motivation|n|the desire or reason to do something|incentive; drive; impetus|apathy
+craftsmanship|n|skill in making things, especially by hand|artistry; workmanship; skill|
+parallel|a|similar or corresponding; side by side without meeting|analogous; similar; corresponding|divergent
+propel|v|to drive or push something forward|drive; push; thrust|
+reliability|n|the quality of being trustworthy or consistently good|dependability; trustworthiness|unreliability
+timber|n|wood prepared for use in building|lumber; wood|
+scan|v|to look over quickly in search of something|skim; survey; browse|
+empower|v|to give someone the authority or power to do something|authorize; enable; entitle|
+means|n|a method or way of achieving something|method; way; medium|
+secular|a|not connected with religious or spiritual matters|worldly; nonreligious; temporal|religious; sacred
+miserable|a|very unhappy; causing great unhappiness|wretched; pitiful; woeful|cheerful
+utility|n|the state of being useful; a public service such as water or power|usefulness; benefit|
+arrogant|a|having an exaggerated sense of one's own importance|haughty; conceited|humble; modest
+perceive|v|to become aware of something through the senses; to regard as|discern; detect; regard|overlook
+postpone|v|to put off to a later time|delay; defer; put off|advance
+critique|n|a detailed analysis and evaluation of something|review; assessment; criticism|
+improper|a|not suitable or appropriate for the situation|inappropriate; unsuitable|proper; appropriate
+soar|v|to rise rapidly to a high level; to fly high|skyrocket; surge; ascend|plunge; nosedive
+woeful|a|very sad; very bad|mournful; pitiful; miserable|joyful
+homicide|n|the killing of one person by another|murder; killing|
+applicant|n|a person who formally applies for something|candidate; claimant|
+repellent|n|a substance that keeps insects away; (adj.) causing disgust|deterrent; repulsive|attractive
+archaeological|a|relating to the study of ancient human remains and objects|antiquarian|
+lose one's temper|p|to become suddenly angry|fly into a rage; get angry|keep one's temper; stay calm
+out of sight|p|not able to be seen|invisible; hidden|in view
+make sense of|p|to understand something that is difficult|comprehend; figure out|
+in the light of|p|taking something into consideration|considering; in view of|
+be entitled to|p|to have the right to have or do something|have a right to; qualify for|
+distribute|v|to give out or spread among a number of people|allocate; dispense; hand out|collect
+aspiring|a|hoping to achieve a particular goal or career|ambitious; would-be; hopeful|
+rationalize|v|to try to justify behavior with logical-sounding reasons|justify; explain away|
+track|v|to follow the course or trail of something|trace; trail; follow|
+maintenance|n|the process of keeping something in good condition|upkeep; preservation; care|neglect
+association|n|a mental connection between things; an organized group|connection; link; society|
+empathy|n|the ability to understand and share another person's feelings|compassion; sympathy; understanding|indifference
+prudent|a|acting with care and thought for the future|cautious; wise; judicious|reckless; imprudent
+reconcile|v|to restore friendly relations; to make two things compatible|reunite; harmonize; settle|
+artificial|a|made by people rather than nature; not sincere|synthetic; man-made; fake|natural; genuine
+sphere|n|a round solid figure; an area of activity or interest|globe; ball; domain; field|
+invoke|v|to call upon; to bring a feeling or idea to mind|evoke; call forth; appeal to|
+acid|n|a chemical substance with a pH below 7; (adj.) sour|sour|alkali; base
+utilitarian|a|designed to be useful rather than attractive|practical; functional|decorative
+fraction|n|a small part or amount of something|fragment; portion; bit|whole
+bustle|v|to move around busily and energetically|hustle; rush; teem|
+typical|a|having the usual qualities of a particular type|representative; characteristic; standard|atypical; unusual
+remains|n|parts left over, especially of a dead body or an old building|relics; ruins; leftovers|
+intuition|n|the ability to know something without conscious reasoning|instinct; hunch; insight|
+podium|n|a small raised platform for a speaker or conductor|platform; stage; rostrum|
+wit|n|the ability to say clever and funny things; quick intelligence|cleverness; humor; intelligence|
+minority|n|the smaller number or part of a group|smaller group|majority
+reference|n|the act of mentioning something; a source of information|mention; allusion; citation|
+ratio|n|the relation in amount between two things|proportion; rate|
+discard|v|to throw away as useless or unwanted|dispose of; throw away; ditch|keep; retain
+intention|n|a plan or aim to do something|purpose; aim; intent|
+discrimination|n|unfair treatment of different groups of people|prejudice; bias; inequity|equality
+solely|ad|only; without anyone or anything else|only; exclusively; merely|
+prestige|n|respect and admiration that comes from achievement or quality|status; reputation; distinction|
+petty|a|of little importance|trivial; minor; insignificant|significant; important
+vacant|a|not occupied or filled|empty; unoccupied|occupied
+scheme|n|a systematic plan; a secret or dishonest plan|plan; plot; design|
+multiple|a|having or involving many parts or elements|numerous; many; various|single
+outscore|v|to score more points than|outplay; beat|
+discern|v|to perceive or recognize something, often with difficulty|detect; perceive; distinguish|
+be obliged to|p|to be forced by circumstances to do something|be compelled to; have to; be bound to|
+blow up|p|to explode or destroy by an explosion|explode; detonate|
+in the wake of|p|following, and often as a result of|after; following|
+be glued to|p|to give all one's attention to something|be absorbed in; be fixed on|
+amount to|p|to add up to; to be equal to|total; equal; come to|
+approval|n|agreement or permission; a favorable opinion|consent; endorsement; acceptance|disapproval; rejection
+excavate|v|to dig out and uncover something buried|dig up; unearth|bury
+metabolic|a|relating to the chemical processes that keep a body alive|physiological|
+wrinkle|n|a small line or fold in skin or cloth|crease; furrow; line|
+suspicious|a|having or causing a feeling that something is wrong|doubtful; dubious; distrustful|trusting
+afford|v|to have enough money or time for; to provide|manage; provide; offer|
+thrill|v|to cause a sudden feeling of excitement|excite; delight; exhilarate|bore
+apprehend|v|to arrest; to understand|arrest; seize; comprehend|release
+prescription|n|a doctor's written instruction for medicine|medication order; remedy|
+lullaby|n|a soothing song sung to make a child sleep|cradle song|
+paradox|n|a statement that seems to contradict itself but may be true|contradiction; puzzle|
+assault|n|a violent physical attack|attack; onslaught; offensive|defense
+outlaw|v|to make something illegal|ban; prohibit; forbid|legalize; permit
+usher|v|to guide someone to a place|guide; escort; lead|
+imprisonment|n|the state of being kept in prison|confinement; detention; incarceration|freedom; release
+spontaneous|a|happening naturally, without planning or outside cause|impulsive; unplanned; voluntary|planned; deliberate
+flap|v|to move wings or a thin object up and down|flutter; wave; beat|
+adapt|v|to change in order to suit new conditions|adjust; accommodate; modify|
+naive|a|lacking experience, wisdom or judgment|innocent; inexperienced; credulous|sophisticated; experienced
+twitter|v|to make a series of short high sounds, like a bird|chirp; tweet; warble|
+sculpt|v|to make a figure by carving or shaping|carve; chisel; shape|
+athlete|n|a person who is skilled at sports|sportsperson; player|
+ultimate|a|coming at the end of a process; the greatest or most extreme|final; eventual; supreme|initial
+stuff|v|to fill something by packing it tightly|cram; pack; fill|
+sow|v|to plant seeds; to spread an idea or feeling|plant; scatter; spread|reap; harvest
+relic|n|an object that has survived from the past|artifact; remnant; remains|
+plot|n|a secret plan to do something harmful; the story of a novel or film|conspiracy; scheme; storyline|
+resolve|v|to find a solution to a problem; to break down into parts|settle; solve; dissolve|
+spot|v|to notice or see something|notice; detect; spy|overlook
+device|n|a thing made for a particular purpose|gadget; tool; apparatus|
+bureaucracy|n|a system of administration with many officials and rules|administration; red tape|
+rehabilitate|v|to restore to health, normal life or good condition|restore; rebuild; recover|
+controversial|a|causing a lot of public disagreement|debatable; disputed; contentious|uncontroversial
+appreciate|v|to recognize the value of; to be grateful for|value; recognize; be grateful for|underestimate
+emission|n|the release of gas, heat or light|discharge; release; exhaust|
+get out of hand|p|to become impossible to control|go out of control; run riot|
+at a loss|p|confused and not knowing what to do or say|bewildered; perplexed; confused|
+do away with|p|to get rid of or abolish something|abolish; eliminate; scrap|keep
+comply with|p|to act in accordance with a rule or request|obey; follow; conform to|violate; defy
+hang out (with)|p|to spend a lot of time somewhere or with someone|spend time with; socialize|
+speculate|v|to form ideas or theories without firm evidence|guess; conjecture; theorize|
+presence|n|the state of being present or existing in a place|attendance; existence|absence
+survival|n|the state of continuing to live or exist|continuance; endurance|extinction
+detail|n|a small individual fact or feature|particular; specific; element|
+relent|v|to become less strict or severe; to finally agree|soften; yield; give in|persist
+territorial|a|relating to an area of land under control|regional; land|
+astonishment|n|great surprise|amazement; surprise; wonder|
+persistence|n|continuing firmly despite difficulty; continued existence|perseverance; tenacity; endurance|
+sprout|v|to begin to grow; to appear and develop|germinate; spring up; emerge|wither
+conviction|n|a firmly held belief; a formal declaration that someone is guilty|belief; certainty|doubt; acquittal
+foster|v|to encourage the development of; to bring up a child|promote; nurture; cultivate|hinder; suppress
+amusement|n|the state of finding something funny; entertainment|entertainment; fun; enjoyment|boredom
+application|n|a formal request; the act of putting something to use|request; use; implementation|
+upkeep|n|the process or cost of keeping something in good condition|maintenance; preservation; care|
+productivity|n|the rate at which goods or results are produced|efficiency; output|
+fertile|a|able to produce abundant crops or offspring|productive; rich; fruitful|barren; sterile
+thorough|a|complete and careful with every detail|comprehensive; meticulous; exhaustive|superficial; careless
+mingle|v|to mix together; to move around and talk with others|mix; blend; socialize|separate
+facade|n|the front of a building; a deceptive outward appearance|front; exterior; pretense|
+adjoin|v|to be next to and joined with|border; neighbor; abut|
+fragrance|n|a pleasant, sweet smell|scent; aroma; perfume|stench
+articulate|v|to express an idea clearly in words|express; voice; enunciate|
+strict|a|demanding that rules are obeyed|stern; rigorous; severe|lenient
+breakdown|n|a failure or collapse; a mechanical failure|collapse; failure; malfunction|
+meditation|n|the act of thinking deeply or focusing the mind|contemplation; reflection|
+vast|a|extremely large in size or amount|immense; huge; enormous|tiny
+solid|a|firm and stable; reliable and substantial|firm; sturdy; substantial|flimsy; liquid
+twirl|v|to spin quickly and lightly around|spin; whirl; twist|
+extinguish|v|to put out a fire; to bring to an end|put out; quench; eliminate|ignite; kindle
+impoverished|a|very poor|poor; destitute; needy|affluent; wealthy
+intermittently|ad|at irregular intervals; not continuously|sporadically; periodically; on and off|continuously
+intrigue|v|to arouse the curiosity or interest of; to plot secretly|fascinate; interest; plot|bore
+hybrid|n|a thing made by combining two different elements|cross; mixture; blend|
+overwhelming|a|very great in amount, force or effect|overpowering; enormous; crushing|negligible
+segment|n|one of the parts into which something is divided|section; part; portion|whole
+lock up|p|to put someone in prison; to shut in|imprison; confine; jail|release
+and so forth|p|and so on; and other similar things|and so on; etc.|
+in the first place|p|at the beginning; as the first reason|originally; to begin with|
+on account of|p|because of|because of; owing to; due to|
+pitch in|p|to join in and help with a task|contribute; help out; cooperate|
+conventional|a|following accepted customs; ordinary|traditional; customary; ordinary|unconventional; innovative
+tranquility|n|a state of peace and calm|calm; peace; serenity|turmoil; chaos
+ovation|n|a long and enthusiastic round of applause|applause; acclaim; cheers|
+scanty|a|too small in size or amount|insufficient; meager; scarce|ample; abundant
+ponder|v|to think about something carefully|contemplate; consider; meditate|
+asset|n|a useful or valuable thing or person; property|resource; advantage; property|liability
+thoughtful|a|considerate of others; absorbed in thought|considerate; caring; reflective|thoughtless
+frail|a|weak and easily broken or harmed|fragile; feeble; weak|robust; sturdy
+adopt|v|to take up and start to use; to legally take another's child as one's own|embrace; take up; accept|reject
+remarkable|a|worthy of attention; unusual|extraordinary; notable; striking|ordinary
+fascinate|v|to attract and hold the strong interest of|captivate; enchant; intrigue|bore
+frighten|v|to make someone afraid|scare; terrify; alarm|reassure
+squeeze|v|to press firmly; to force into a small space|press; compress; cram|
+poultry|n|domestic birds such as chickens kept for eggs or meat|fowl; chickens|
+intervene|v|to come between so as to prevent or change a result|interfere; intercede; step in|
+soak|v|to make something completely wet|drench; saturate; steep|
+minimize|v|to reduce to the smallest possible amount|reduce; diminish; downplay|maximize
+ardent|a|very enthusiastic or passionate|passionate; fervent; avid|indifferent
+ebb|v|to flow back; to gradually become weaker|recede; decline; wane|flow; rise
+detach|v|to separate or remove from something|separate; disconnect; remove|attach
+apparatus|n|the equipment needed for a particular activity|equipment; device; machinery|
+willingness|n|the quality of being ready to do something|readiness; eagerness|reluctance
+stability|n|the state of being steady and not likely to change|steadiness; security; balance|instability
+awkward|a|clumsy; causing embarrassment|clumsy; uncomfortable; inept|graceful
+untainted|a|not damaged, spoiled or polluted|pure; spotless; uncontaminated|contaminated; tainted
+household|n|all the people living together in one home|family; home|
+elusive|a|difficult to find, catch or define|evasive; slippery; hard to pin down|
+stride|v|to walk with long, decisive steps|march; pace|
+gasp|v|to take a short, quick breath through surprise or pain|pant; gulp|
+compassionate|a|feeling or showing sympathy for others' suffering|sympathetic; caring; kind|heartless; cruel
+fusion|n|the process of joining two or more things into one|merger; union; blend|separation
+tumor|n|an abnormal swelling or growth in the body|growth; lump; swelling|
+synthesis|n|the combination of parts to form a whole|combination; integration; blend|analysis
+exposure|n|the state of being exposed; the revealing of something hidden|disclosure; revelation; vulnerability|concealment
+toss and turn|p|to move about restlessly in bed|be restless; lie awake|
+as a whole|p|considered all together|altogether; overall; in general|
+take pride in|p|to be proud of|be proud of; pride oneself on|be ashamed of
+spill over|p|to spread into another area or situation|spread; overflow|
+set back|p|to delay the progress of|delay; hinder; hold back|advance
+on behalf of|p|as a representative of; for the benefit of|representing; in the name of|
